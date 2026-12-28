@@ -1,4 +1,4 @@
-# InferLite: Accelerated Neural Network Inference Using TensorRT & Triton Server
+# InferLite: Neural Network Inference Using Triton Server
 
 Welcome to **InferLite**. This project provides a full end-to-end implementation for optimizing a PyTorch model and serving it using NVIDIA's industry-standard Triton Inference Server with TensorRT for maximum acceleration.
 
